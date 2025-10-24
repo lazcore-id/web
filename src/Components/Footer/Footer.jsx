@@ -4,9 +4,9 @@ const Footer = () => {
     return (
         <footer className="footer-section position-relative">
             <div className="footer-widgets-wrapper style1 fix">
-                <div className="shape1"><img src="/assets/images/shape/footerShape1_1.png" alt="shape" /></div>
-                <div className="shape2"><img src="/assets/images/shape/footerShape1_2.png" alt="shape" /></div>
-                <div className="shape3"><img src="/assets/images/shape/footerShape1_3.png" alt="shape" /></div>
+                <div className="shape1"><img src="/assets/images/newAssets/footerShape1_1.png" alt="shape" /></div>
+                <div className="shape2"><img src="/assets/images/newAssets/footerShape1_2.png" alt="shape" /></div>
+                <div className="shape3"><img src="/assets/images/newAssets/footerShape1_3.png" alt="shape" /></div>
                 <div className="container">
                     <div className="row">
                         <div className="col-xl-4 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".2s">
@@ -139,8 +139,7 @@ const Footer = () => {
                                             </svg>
                                         </div>
                                         <div className="link">
-                                            <a href="mailto:contact.tech@gmail.com">contact.tech@gmail.com</a> <br/>
-                                            <a href="mailto:info@Niotech.com">info@Niotech.com</a>
+                                            <a href="mailto:support@lazcore.id">support@lazcore.id</a> <br/>
                                         </div>
                                     </div>
                                     <div className="info">
@@ -162,8 +161,7 @@ const Footer = () => {
                                             </svg>
                                         </div>
                                         <div className="link">
-                                            <a href="tel:21314234323543">+880 123 654 789 00</a> <br/>
-                                            <a href="tel:35234523452345">+001 6520 698 00</a>
+                                            <a href="https://wa.me/628112333320" target="_blank">08112333320</a> <br/>
                                         </div>
                                     </div>
                                 </div>
